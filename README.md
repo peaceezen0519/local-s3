@@ -1,3 +1,5 @@
+> **This is a copy of [local-s3](https://github.com/Robothy/local-s3) by Robothy.** Go there for updates, questions and issues.
+
 # LocalS3
 
 [![Build](https://github.com/Robothy/local-s3/actions/workflows/build.yml/badge.svg)](https://github.com/Robothy/local-s3/actions/workflows/build.yml)
