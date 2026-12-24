@@ -1,7 +1,7 @@
 [versions]
 logback = "1.6.4"
 awssdkS3 = "2.55.9"
-jackson = "2.22.3"
+jackson = "2.23.1"
 nettyHttpRouter = "1.18"
 apacheCommonsCodec = "1.22.1"
 netty = "4.2.18.Final"
